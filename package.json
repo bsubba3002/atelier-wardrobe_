@@ -1,0 +1,12 @@
+{
+  "name": "atelier-wardrobe",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Private wardrobe planner with camera, themes and an on-device stylist",
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "build": "node scripts/build.js",
+    "test": "node scripts/build.js && node tests/app.test.js"
+  },
+  "devDependencies": { "playwright": "^1.48.0" }
+}
